@@ -8,10 +8,11 @@ El proyecto permite controlar y monitorear elementos de una maqueta de vivienda 
 
 ---
 
-## 👥 Integrantes
+## 👥 Integrantes y Roles
 
-| **Jesús Ibarra** |
-| **Milagros Ortiz**m|
+|-----------|------|
+| **Jesús Ibarra** | Diseño del sistema, MQTT, programación ESP32, documentación |
+| **Milagros Ortiz** | Modelos ML, entrenamiento de google assistant, documentación |
 
 ---
 
