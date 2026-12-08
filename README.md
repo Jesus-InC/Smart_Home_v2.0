@@ -10,9 +10,8 @@ El proyecto permite controlar y monitorear elementos de una maqueta de vivienda 
 
 ## 👥 Integrantes
 
-|-----------|
 | **Jesús Ibarra** |
-| **Milagros Ortiz** |
+| **Milagros Ortiz**m|
 
 ---
 
