@@ -8,6 +8,15 @@ El proyecto permite controlar y monitorear elementos de una maqueta de vivienda 
 
 ---
 
+## 👥 Integrantes
+
+| Integrante |
+|-----------|
+| **Jesús Ibarra** |
+| **Milagros Ortiz** |
+
+---
+
 ## 🧠 Objetivo general
 
 Diseñar e implementar un sistema domótico modular capaz de controlar actuadores, leer sensores ambientales y ejecutar modos de operación manual, automático e inteligente mediante comunicación MQTT entre una ESP32 y una Raspberry Pi.
